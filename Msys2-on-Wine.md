@@ -29,19 +29,19 @@
     * # Workaround [bug 40483](https://bugs.winehq.org/show_bug.cgi?id=40483) and [bug 40482](https://bugs.winehq.org/show_bug.cgi?id=40482)
     * `$ MSYSTEM=MSYS wine usr/bin/mintty.exe --exec /usr/bin/bash -l`
 
-         * If you see a screen that says "This is first start of Msys2. You MUST restart shell to apply necessary actions.", then everything seems fine so far. Now you can leave MSYS2, just type `exit` in MSYS2 Shell in Wine console:
+         * If you see a screen that says "This is first start of Msys2. You MUST restart shell to apply necessary actions.", then everything seems fine so far. Now you can leave Msys2, just type `exit` in Msys2 Shell in Wine console:
          * `$ exit`
 
 #### Run pacman
 
-1. Restart MSYS2 shell
+1. Restart Msys2 shell
     * `$ MSYSTEM=MSYS wine usr/bin/mintty.exe --exec /usr/bin/bash -l`
 
 1. (optional) Edit `/etc/pacman.d/mirrorlist.*` to switch to a faster repo. For example, Chinese users might prefer [USTC Mirror](http://mirrors.ustc.edu.cn/msys2/) rather than the default repo. You can extract [msys-ustc-mirror.zip](https://github.com/WineAsCI/msys2-tools/blob/master/msys-ustc-mirror.zip?raw=true) in `~/.wine/drive_c/msys32/etc/pacman.d` to overwrite the mirrorlist.
 
-1. Update the package database, then you can install packages from MSYS2 repo
+1. Update the package database, then you can install packages from Msys2 repo
 
-   * In MSYS2 shell:
+   * In Msys2 shell:
       * `$ pacman -Sy`
       * and for example `$ pacman -S vim`
 
@@ -49,18 +49,18 @@
 
       * `$ update-core`
 
-1. Close MSYS2, run it again with `wine start msys2_shell.bat` and update the rest with:
+1. Close Msys2, run it again with `wine start msys2_shell.bat` and update the rest with:
 
       * `$ pacman -Su`
 
 1. After update, if `wine start msys2_shell.bat` works abnormally, run `wine usr/bin/mintty.exe --exec /usr/bin/bash -l` instead to work around bug [40482](https://bugs.winehq.org/show_bug.cgi?id=40482) and [40483](https://bugs.winehq.org/show_bug.cgi?id=40483).
 
 
-    Refer to https://msys2.github.io/ for generic MSYS2 help.
+    Refer to https://msys2.github.io/ for generic Msys2 help.
 
     Refer to https://wiki.archlinux.org/index.php/pacman for generic pacman help.
 
-#### Use makepkg to build packages inside MSYS2
+#### Use makepkg to build packages inside Msys2
 
 1. Install toolchain using pacman
 
@@ -108,11 +108,13 @@ Documentation: https://docs.tea-ci.org/usage/overview/
 
 Feel free to share Tea CI to more open source developers. Please add your project to this wiki page as a collection. Join https://gitter.im/TeaCI/drone for discussion about Tea CI.
 
-#### **OUTDATED** Use MSYS2 in Travis CI:
+#### **OUTDATED** Use Msys2 in Travis CI:
+
+OUTDATED: Please help us port build configurations from Travis CI to Tea CI
 
 Travis CI is a continuous integration platform, supports Linux and OS X. Travis CI provides free service to open source projects.
 
-Here is a demo for how to build the elinks package in MSYS2 on top of Wine in Travis CI:
+Here is a demo for how to build the elinks package in Msys2 on top of Wine in Travis CI:
 https://travis-ci.org/fracting/elinks
 In the above demo, we collect all known workarounds together in a set of script, which makes normal users' life easier. Refer to https://github.com/fracting/elinks/blob/master/.travis.yml for more details.
 The command line interface of our script set is not stable yet, we will document more details once we have a stable interface.
@@ -120,7 +122,7 @@ The command line interface of our script set is not stable yet, we will document
 
 ##### **Build Status**
 
-| Project | MSYS2 | MinGW32 | MinGW64 |
+| Project | Msys2 | MinGW32 | MinGW64 |
 |---------|--------|--------|--------|
 | elinks | [![Build Status][1]][2] |||
 | irssi | [![Build Status][5]][6] |||
@@ -244,7 +246,7 @@ It is very useful to use Valgrind + Wine to discovery memory bug of Win32 softwa
 Known bugs and limitations for Wine + Valgrind:
 
 
-   * MSYS2/Cygwin hangs unless `--smc-check=all` is used, see [bug 550](https://bugs.wine-staging.com/show_bug.cgi?id=550)
+   * Msys2/Cygwin hangs unless `--smc-check=all` is used, see [bug 550](https://bugs.wine-staging.com/show_bug.cgi?id=550)
 
    * [Other Wine bugs affecting Valgrind users](https://bugs.wine-staging.com/buglist.cgi?quicksearch=valgrind&list_id=4209)
 
@@ -252,13 +254,13 @@ Known bugs and limitations for Wine + Valgrind:
 
 #### To do:
 
-* Compile and run test suites of all MSYS2 packages on top of Wine. See also http://wiki.winehq.org/UnitTestSuites
+* Compile and run test suites of all Msys2 packages on top of Wine. See also http://wiki.winehq.org/UnitTestSuites
 
 * Use [c-reduce](https://embed.cs.utah.edu/creduce/using/) to convert failure test suite into simplified minimal test case for Wine, integrate c-reduce with CI platform.
 
 * Upstream our CI build scripts to open source projects.
 
-* Set up a build bot on Appveyor CI (for Windows, as comparison build). Improve Travis CI build, or investigate customer Drone CI build environment to support MSYS2. Run regression tests for every commit to catch bugs in first minute.
+* Set up a build bot on Appveyor CI (for Windows, as comparison build). Improve Travis CI build, or investigate customer Drone CI build environment to support Msys2. Run regression tests for every commit to catch bugs in first minute.
 
 * Implement Wine based build slaver, upstream to Jenkins, buildbot, Drone CI, GitLab CI, etc.
 
