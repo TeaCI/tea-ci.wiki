@@ -1,10 +1,10 @@
-##### Steps to use MSYS2, pacman and makepkg in Wine
+##### Steps to use Msys2, pacman and makepkg in Wine
 
 #### Compile and Install Wine
 
 1. **IMPORTANT** Install latest [Wine Staging](https://wine-staging.com/). Wine Staging provides pre-built packages for a couple of distributions every two weeks.
 
-#### Install MSYS2
+#### Install Msys2
 
 1. Backup or remove your old wineprefix:
 
@@ -12,24 +12,24 @@
 
     Refer to http://wiki.winehq.org/FAQ#wineprefix for more backgrounds about wineprefix.
 
-1. Download MSYS2 installer
+1. Download Msys2 installer
 
     `$ wget http://repo.msys2.org/distrib/msys2-i686-latest.exe`
 
-1. Install MSYS2
+1. Install Msys2
 
     `$ wine msys2-i686-latest.exe`
 
     (Ignore error "mintty: could not load icon from '/msys2.ico': File not found" if it happens)
 
-1. Initialize MSYS2 shell
+1. Initialize Msys2 shell
 
     * In Unix shell:
     * `$ cd ~/.wine/drive_c/msys32/`
     * # Workaround [bug 40483](https://bugs.winehq.org/show_bug.cgi?id=40483) and [bug 40482](https://bugs.winehq.org/show_bug.cgi?id=40482)
     * `$ MSYSTEM=MSYS wine usr/bin/mintty.exe --exec /usr/bin/bash -l`
 
-         * If you see a screen that says "This is first start of MSYS2. You MUST restart shell to apply necessary actions.", then everything seems fine so far. Now you can leave MSYS2, just type `exit` in MSYS2 Shell in Wine console:
+         * If you see a screen that says "This is first start of Msys2. You MUST restart shell to apply necessary actions.", then everything seems fine so far. Now you can leave MSYS2, just type `exit` in MSYS2 Shell in Wine console:
          * `$ exit`
 
 #### Run pacman
@@ -86,9 +86,9 @@
 
     Refer to https://wiki.archlinux.org/index.php/Makepkg for generic makepkg help.
 
-#### Use MSYS2 in Tea CI:
+#### Use Msys2 in Tea CI:
 
-We created http://www.tea-ci.org for Windows open source application developers.
+We created https://www.tea-ci.org for Windows open source application developers.
 
 Examples:
 
@@ -98,7 +98,7 @@ http://tea-ci.org/Alexpux/MINGW-packages
 
 Documentation: https://docs.tea-ci.org/usage/overview/
 
-| Project |         |
+| Project | Build Status |
 |---------|---------|
 | LibrePilot |[![Build Status](https://tea-ci.org/api/badges/librepilot/LibrePilot/status.svg?branch=next)](https://tea-ci.org/librepilot/LibrePilot) |
 | winpty | [![Build Status](https://tea-ci.org/api/badges/rprichard/winpty/status.svg)](https://tea-ci.org/rprichard/winpty) |
@@ -106,6 +106,7 @@ Documentation: https://docs.tea-ci.org/usage/overview/
 | MAME | [![Build Status](https://tea-ci.org/api/badges/mamedev/mame/status.svg)](https://tea-ci.org/mamedev/mame) |
 | MyPaint | [![Build Status](https://tea-ci.org/api/badges/mypaint/mypaint/status.svg)](https://tea-ci.org/mypaint/mypaint) |
 
+Feel free to share Tea CI to more open source developers. Please add your project to this wiki page as a collection. Join https://gitter.im/TeaCI/drone for discussion about Tea CI.
 
 #### **OUTDATED** Use MSYS2 in Travis CI:
 
@@ -122,7 +123,6 @@ The command line interface of our script set is not stable yet, we will document
 | Project | MSYS2 | MinGW32 | MinGW64 |
 |---------|--------|--------|--------|
 | elinks | [![Build Status][1]][2] |||
-| winpty | [![Build Status][3]][4] |||
 | irssi | [![Build Status][5]][6] |||
 | jhbuild | [![Build Status][7]][8] |||
 | tmux | [![Build Status][9]][10] |||
