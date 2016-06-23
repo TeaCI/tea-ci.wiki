@@ -105,8 +105,8 @@ Documentation: https://docs.tea-ci.org/usage/overview/
 | Merkaartor | [![Build Status](https://tea-ci.org/api/badges/openstreetmap/merkaartor/status.svg)](https://tea-ci.org/openstreetmap/merkaartor) |
 | MAME | [![Build Status](https://tea-ci.org/api/badges/mamedev/mame/status.svg)](https://tea-ci.org/mamedev/mame) |
 | MyPaint | [![Build Status](https://tea-ci.org/api/badges/mypaint/mypaint/status.svg)](https://tea-ci.org/mypaint/mypaint) |
-| libbsdf | [![Build Status](https://tea-ci.org/api/badges/libbsdf/libbsdf/status.svg)](https://tea-ci.org/libbsdf/libbsdf) |
-| bsdfprocessor | [![Build Status](https://tea-ci.org/api/badges/bsdfprocessor/bsdfprocessor/status.svg)](https://tea-ci.org/bsdfprocessor/bsdfprocessor) |
+| libbsdf | [![Build Status](https://tea-ci.org/api/badges/mkae/libbsdf/status.svg)](https://tea-ci.org/mkae/libbsdf) |
+| BSDFProcessor | [![Build Status](https://tea-ci.org/api/badges/mkae/BSDFProcessor/status.svg)](https://tea-ci.org/mkae/BSDFProcessor) |
 
 Feel free to share Tea CI to more open source developers. Please add your project to this wiki page as a collection. Join https://gitter.im/TeaCI/drone for discussion about Tea CI.
 
