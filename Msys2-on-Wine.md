@@ -107,6 +107,7 @@ Documentation: https://docs.tea-ci.org/usage/overview/
 | MyPaint | [![Build Status](https://tea-ci.org/api/badges/mypaint/mypaint/status.svg)](https://tea-ci.org/mypaint/mypaint) |
 | libbsdf | [![Build Status](https://tea-ci.org/api/badges/mkae/libbsdf/status.svg)](https://tea-ci.org/mkae/libbsdf) |
 | BSDFProcessor | [![Build Status](https://tea-ci.org/api/badges/mkae/BSDFProcessor/status.svg)](https://tea-ci.org/mkae/BSDFProcessor) |
+| Lucciefr | [![Build Status](https://tea-ci.org/api/badges/castle-anthrax/Lucciefr/status.svg)](https://tea-ci.org/castle-anthrax/Lucciefr) |
 
 Feel free to share Tea CI to more open source developers. Please add your project to this wiki page as a collection. Join https://gitter.im/TeaCI/drone for discussion about Tea CI.
 
