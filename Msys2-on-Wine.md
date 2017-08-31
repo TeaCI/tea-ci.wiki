@@ -1,3 +1,11 @@
+### Currently Broken
+
+*As of wine <= 2.15 & current MSYS2 (20161025 base package or newer), this won't work.*
+
+See this issue: https://github.com/Alexpux/MSYS2-packages/issues/682
+
+Older MSYS2 (pre-Cygwin 2.6) may work.
+
 ##### Steps to use Msys2, pacman and makepkg in Wine
 
 #### Compile and Install Wine
